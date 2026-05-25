@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Strawberky</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                
+                <img src="img/Иконка.png" alt="Иконка магазина" class="header__img">
+
+                
+                
+
+                <nav class="header__menu">
+                    <ul class="header__menu-list">
+
+                        <li class="header__menu-item">
+                            <p class="header__menu-link">Главная</p>
+                        </li>
+
+                        <li class="header__menu-item">
+                            <p class="header__menu-link">Каталог</p>
+                        </li>
+
+                        <li class="header__menu-item">
+                            <p class="header__menu-link">О нас</p>
+                        </li>
+
+                        <li class="header__menu-item">
+                            <p class="header__menu-link">Контакты</p>
+                        </li>
+
+                    </ul>
+                </nav>
+                <button id="mode">
+                    <img src="img/Переключатель.png" alt="Переключатель" class="header__pere">
+                </button>
+                
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Strawberky</h1>
+
+                <div class="hero__info">
+                    <h2 class="hero__info-1">Лимитированные бренды</h2>
+                    <h3 class="hero__info-2">Широкий ассортимент</h3>
+                    <h4 class="hero__info-3">Отвечаем за стиль</h4>
+                </div>
+
+                <a href="" class="hero__cta">Подписаться</a>
+            </div>
+        </section>
+
+        <div class="towards">
+            <section class="products">
+                <div class="container">
+                    <h2 class="products__title-title">Каталог товаров</h2>
+
+                    <div class="products__cards">
+                        <div class="product__card" data-id="1">
+                            <img src="img/image 2.png" alt="Поло Lacoste" class="product__card-img" >
+                            <h2 class="product__card-title">Поло Lacoste</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                                <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="1200">1200₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                        <div class="product__card" data-id="2">
+                            <img src="img/image 3.png" alt="Поло Lacoste" class="product__card-img"  >
+                            <h2 class="product__card-title">Поло Lacoste</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                            <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="1500">1500₽</p>
+                            </div>
+                           
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                            
+                            
+                        </div>
+
+                        <div class="product__card" data-id="3">
+                            <img src="img/image 4.png" alt="Поло Lacoste" class="product__card-img" >
+                            <h2 class="product__card-title">Поло Lacoste</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                            <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="1700">1700₽</p>
+                                </div>
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+                        
+                         <div class="product__card" data-id="4">
+                            <img src="img/image 5.png" alt="Худи The North Face" class="product__card-img" >
+                            <h2 class="product__card-title">Худи The North Face</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="5100">5100₽</p>
+                                </div>
+                                
+                            
+
+                            <button class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="5">
+                            <img src="img/image 6.png" alt="Худи The Merch" class="product__card-img" >
+                            <h2 class="product__card-title">Худи The Merch</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="6000">6000₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="6">
+                            <img src="img/image 8.png" alt="Худи Сила Ветра" class="product__card-img" >
+                            <h2 class="product__card-title">Худи Сила Ветра</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="3000">3000₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="7">
+                            <img src="img/image 9.png" alt="Gloria" class="product__card-img" >
+                            <h2 class="product__card-title">Джинсы Gloria</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="2400">2400₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="8">
+                            <img src="img/image 10.png" alt="Прсто джинсы" class="product__card-img" >
+                            <h2 class="product__card-title">Просто джинсы</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                                <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="3000">3000₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="9">
+                            <img src="img/image 12.png" alt="Джинсы YOUNEDE" class="product__card-img" >
+                            <h2 class="product__card-title">Джинсы YOUNEDE</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="4500">4500₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="10">
+                            <img src="img/image 14.png" alt="Кроссовки Balenciaga" class="product__card-img" >
+                            <h2 class="product__card-title">Кроссовки Balenciaga</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="12500">12500₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="11">
+                            <img src="img/image 18.png" alt="Кроссовки Nike Air Max Bia" class="product__card-img" >
+                            <h2 class="product__card-title">Кроссовки Nike Air Max</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                           
+                               <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="17800">17800₽</p>
+                                </div>
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                         <div class="product__card" data-id="12">
+                            <img src="img/image 17.png" alt="Кроссовки New Balance" class="product__card-img" >
+                            <h2 class="product__card-title">Кроссовки New Balance</h2>
+                            <div class="product__card-wrapper">
+                                <button class="product__card-minus">-</button>
+                                <span class="product__card-number">1</span>
+                                <button class="product__card-plus">+</button>
+                            </div>
+
+                                <div class="product__card-price">
+                                     <p class="price" >Цена:</p>
+                                     <p class="price-item" data-baseprice="18000">18000₽</p>
+                                </div>
+                                
+                                
+                            
+
+                            <button data-cart type="button" class="product__card-in-cart">В корзину</button>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <aside class="sidebar">
+                <div class="container">
+                    <div class="cart">
+                        <h1 class="cart__title">Ваш заказ</h1>
+                        <div class="empty-cart-message">
+                            Корзина пуста
+                        </div>
+                        <div class="cart-wrapper">
+                            
+                        </div>
+                        <div class="cart__result">
+                            <p class="result">Итого:</p>
+                            <span class="total-price"></span>
+                        </div>
+                        <button class="card__btn">Заказать</button>
+                    </div>
+                </div>
+            
+
+            </aside>
+        </div>
+        
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper-top">
+                <img src="img/Иконка.png" alt="Иконка магазина" class="footer__img">
+
+
+                <div class="subscribe__wrapper">
+                    <p class="subscribe__text">Новости о новинках, акции, персональные предложения</p>
+                    <form class="subscribe__form">
+                        <input type="text" class="subscribe__input" placeholder="Имя" required>
+                        <input type="email" class="subscribe__input" placeholder="Email" required>
+                        <button class="subscribe__button">Подписаться</button>
+                    </form>
+                </div>
+
+                 <div class="footer__contacts">
+                    <a href="mail:tomyemail@mail.ru" class="footer__contacts-item">kosta1709@yandex.ru</a>
+                    <a href="" class="footer__contacts-tel">8-905-517-12-84</a>
+                    <div class="footer__img-socialnetworks">
+                        <img src="img/telegram.png" alt="telegram" class="footer-telegram">
+                        <img src="img/instagram.png" alt="instagram" class="footer-insta">
+                        <img src="img/vk.png" alt="vk" class="footer-vk">
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="footer__wrapper-bottom">
+                <a href="#" class="footer__politic">Политика конфиденциальности</a>
+                <p class="footer__copyright">Strawberky©2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
